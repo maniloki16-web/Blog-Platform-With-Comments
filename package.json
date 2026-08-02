@@ -1,0 +1,14 @@
+{
+  "name": "blog-platform-with-comments",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.0",
+    "express": "^4.18.2",
+    "express-session": "^1.17.4",
+    "sqlite3": "^5.1.6"
+  }
+}
